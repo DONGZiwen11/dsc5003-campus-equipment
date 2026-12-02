@@ -7,7 +7,7 @@ DSC5003 Track 1 project for browsing campus equipment, checking items out and in
 Requires Python 3.11 or later. From the repository root, run:
 
 ```powershell
-cd code
+cd dsc5003-organized/code
 python app.py --port 8001
 ```
 
